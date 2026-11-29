@@ -587,13 +587,31 @@
 /* На узком десктопе и планшете меню всё равно переносится — ужимаем его,
    чтобы уместилось в две строки, а не в три. */
 @include _1280 {
+    .gkb-header__top {
+        gap: 10px;
+    }
+
+    .gkb-header__nav {
+        gap: 0;
+    }
+
     .gkb-header__nav-link {
-        padding: 7px 8px;
+        padding: 7px 5px;
         font-size: var(--gkb-fs-sm);
     }
 
     .gkb-header__search {
         flex: 0 1 160px;
+    }
+}
+
+/* Семь пунктов меню в одну строку не помещаются уже ниже ~1170px, а flex
+   переносил на вторую строку один последний пункт. Здесь меню встаёт
+   ровными строками 4 + 3 (с запасом по ширине — до 1200px). */
+@media (min-width: 900px) and (max-width: 1199.98px) {
+    .gkb-header__nav {
+        display: grid;
+        grid-template-columns: repeat(4, max-content);
     }
 }
 
