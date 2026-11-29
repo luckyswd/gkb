@@ -100,6 +100,15 @@ $termName = static function ($term) use ($lang): string {
     return $term->name;
 };
 
+/* «Партнёры» — последним пунктом меню, только в русской версии и пока
+   страница опубликована. Добавляется кодом, а не в настройках меню: тот же
+   список выводит подвал, где ссылка на партнёров уже есть. */
+if ($lang !== 'en' && ($partnersUrl = \seo\Partners::url())) {
+    $fields['links'] = array_merge((array) ($fields['links'] ?? []), [
+        ['link' => ['url' => $partnersUrl, 'title' => 'Партнёры', 'target' => '']],
+    ]);
+}
+
 /** Ссылка «Где купить?» берётся из меню, чтобы подпись оставалась за редактором. */
 $whereLink = null;
 foreach (($fields['links'] ?? []) as $menuItem) {
