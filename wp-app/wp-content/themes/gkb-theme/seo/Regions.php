@@ -85,13 +85,13 @@ class Regions
                 if ($dealerName === '' && $text === '') {
                     continue;
                 }
-                preg_match_all('/\+?375[\s\-()]*\d{2}[\s\-()]*\d{3}[\s\-]*\d{2}[\s\-]*\d{2}/u', $text, $phones);
+                $phones = self::phones($text);
                 preg_match('/\b([a-z0-9-]+\.(?:by|ru|com|net))\b/iu', $text, $site);
                 $dealers[] = [
                     'name' => $dealerName,
                     'address_html' => $addressHtml,
                     'address_text' => $text,
-                    'phones' => array_values(array_unique(array_map('trim', $phones[0] ?? []))),
+                    'phones' => $phones,
                     'site' => !empty($site[1]) ? 'https://' . strtolower($site[1]) . '/' : '',
                 ];
             }
@@ -118,6 +118,17 @@ class Regions
             }
         }
         return self::$all = $ordered;
+    }
+
+    /**
+     * Телефоны +375 из текста карточки: мобильные (+375 29 123 45 67) и городские
+     * с кодом из 3–4 цифр (+375 162 27 41 80, +375 1643 4 15 10) — всего 9 цифр
+     * после 375, между цифрами допустимы пробелы, дефисы и скобки.
+     */
+    public static function phones(string $text): array
+    {
+        preg_match_all('/\+?375(?:[\s\-()]*\d){9}(?!\d)/u', $text, $m);
+        return array_values(array_unique(array_map('trim', $m[0] ?? [])));
     }
 
     public static function get(string $slug): ?array
