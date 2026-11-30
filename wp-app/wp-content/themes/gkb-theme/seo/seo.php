@@ -21,7 +21,6 @@ require_once __DIR__ . '/Fields.php';
 require_once __DIR__ . '/Calculator.php';
 require_once __DIR__ . '/Agents.php';
 require_once __DIR__ . '/Partners.php';
-require_once __DIR__ . '/DealersEdit2612.php';
 
 seo\Fields::register();
 seo\ProductData::register();
@@ -32,7 +31,6 @@ seo\IndexNow::register();
 seo\Redirects::register();
 seo\Perf::register();
 seo\Agents::register();
-seo\DealersEdit2612::register();
 
 /*
  * All in One SEO на время перехода: пока плагин активен, его вывод в head,
