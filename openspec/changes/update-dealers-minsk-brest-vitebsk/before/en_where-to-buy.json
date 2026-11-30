@@ -1,0 +1,955 @@
+{
+ "dealers": [
+  {
+   "region": "Minsk",
+   "cards": [
+    {
+     "name": "OOO «DESH»",
+     "html": "<p>Online store address &#8212; <a href=\"http://minskgas.by\"><strong>minskgas.by</strong></a></p> <p>g. Mnsk, ul. O. Koshevogo, d. 7</p> <p>Mon-Sat 09:00-22:00, Sun 09:00-19:00<br /> break 13:00-13:30</p>"
+    },
+    {
+     "name": "OOO «Triovist»",
+     "html": "<p>Online store address &#8212; <a href=\"http://21vek.by\"><strong>21vek.by</strong></a></p>"
+    },
+    {
+     "name": "OOO «BLK7»",
+     "html": "<p>Online store address &#8212; <a href=\"http://100kotlov.by\"><strong>100kotlov.by</strong></a></p> <p>g. Minsk, ul. Montazhnikov, d. 9</p> <p>Mon-Sat 09:00-20:00, Sat 09:00-15:00, day off &#8212; Sunday</p>"
+    },
+    {
+     "name": "OOO «Gorod kotlov i otopleniya»",
+     "html": "<p>Online store address &#8212;<strong> </strong><a href=\"http://cyclone.by\"><strong>cyclone.by</strong></a></p> <p>g. Minsk, ul. Biryuzova, d. 4/5-1012</p> <p>Mon-Fri 09:00-19:00, Sat 10:00-16:00, Sunday off</p>"
+    },
+    {
+     "name": "OOO «Sklad Kotlov»",
+     "html": "<p>Online store address &#8212; <a href=\"http://hot-n-hot.by\"><strong>hot-n-hot.by</strong></a></p> <p>g. Minsk, ul. Zmitroka Byaduli, 13, korp. 4</p> <p>Mon-Fri 09:00-18:00. Wed-Sun 10:00-16:00</p>"
+    },
+    {
+     "name": "OOO «GazTeploTorg»",
+     "html": "<p>Online store address &#8212; <a href=\"http://teplodvor.by\"><strong>teplodvor.by</strong></a></p> <p>g. Minsk, ul. Matusevicha, d. 64, of.151</p> <p>Mon-Fri 09:00 &#8212; 19:00,<br /> Wed-Sun 10:00 &#8212; 18:00</p>"
+    },
+    {
+     "name": "OOO «Bifiter»",
+     "html": "<p>Online store address &#8212; <a href=\"http://ktl.by\"><strong>ktl.by</strong></a></p> <p>g. Minsk, pr-t. Pushkina 52</p> <p>Mon-Fri 10:00-18:00, Sat: 11:00-13:00, day off &#8212; Sunday</p>"
+    },
+    {
+     "name": "OOO «SanBiznesGrupp»",
+     "html": "<p>Online store address &#8212; <a href=\"http://sbg.by\"><strong>sbg.by</strong></a></p> <p>g. Minsk, Alibegova 12B</p> <p>Mon-Fri 09:00 &#8212; 20:00, Sat 09:00 &#8212; 14:00, day off &#8212; Sunday</p>"
+    },
+    {
+     "name": "IP Baron Tat’yana Nikolaevna",
+     "html": "<p>Online store address &#8212; <a href=\"http://teplo-izba.by amazonka.by\"><strong>teplo-izba.by amazonka.by</strong></a></p> <p>g. Minsk, ul .Gorovca, 32 pom.130</p> <p>Mon-Fri 09:00-18:00,<br /> Sunday off</p>"
+    }
+   ]
+  },
+  {
+   "region": "Minsk region",
+   "cards": [
+    {
+     "name": "GP Machulishchi",
+     "html": "<p>ul, Central&#8217;naya 1A-2</p> <p>tel.: +375291516890</p>"
+    },
+    {
+     "name": "IP Greben’ Elena Pavlovna",
+     "html": "<p>Mar&#8217;ina Gorka Ul.CHapaeva 2a</p> <p>09:00 to 19:00</p>"
+    },
+    {
+     "name": "CHTUP «Promtrejd»",
+     "html": "<p>g. Kleck, ul.Tekhnicheskaya, d.5</p>"
+    }
+   ]
+  },
+  {
+   "region": "Gomel region",
+   "cards": [
+    {
+     "name": "OOO «StilonTrejd»",
+     "html": "<p>g. ZHlobin, ul. Karla Marksa, d. 64</p> <p>Mon-Fri 09:00-18:00, Sat-Sun 10:00-15:00</p>"
+    },
+    {
+     "name": "OOO «Mir Santekhnika»",
+     "html": "<p>Online store address &#8212; <a href=\"http://mir-santex.by\"><strong>mir-santex.by</strong></a></p> <p>g. Gomel&#8217;, pr-t Lenina, d. 14</p> <p>Mon-Fri 09:00-19:00, Sat-Sun 09:00-17:00</p>"
+    },
+    {
+     "name": "IP Kuharenko Evgenij Vladimirovich",
+     "html": "<p>G.ZHlobin<br /> Pervomajskaya 127 a</p> <p>Mon-Fri 09:00-18:00<br /> Sat-Sun 10:00-15:00</p>"
+    },
+    {
+     "name": "IP Ruzhickij Oleg Anatol’evich",
+     "html": "<p>ul. Kozlova 35, ZHlobin</p> <p>Mon-Fri 09:00-18:00, Sat-Sun 09:00-16:00</p>"
+    },
+    {
+     "name": "OOO “SogrejDom Plyus”",
+     "html": "<p>Online store address &#8212; <a href=\"http://sogreydom.by\"><strong>sogreydom.by</strong></a></p>"
+    }
+   ]
+  },
+  {
+   "region": "Brest region",
+   "cards": [
+    {
+     "name": "CHTPUP «Gazterma»",
+     "html": "<p>Online store address &#8212; <a href=\"http://gazterma.by\"><strong>gazterma.by</strong></a></p> <p>g.Brest, ul.Dvornikova, 3</p> <p>Mon-Fri 09:00-18:00, Sat 09:00-17:00, Sun 10:00-14:00</p>"
+    },
+    {
+     "name": "OOO «LandanLyuks»",
+     "html": "<p>Online store address &#8212; <a href=\"http://landan.by\"><strong>landan.by</strong></a></p> <p>Brestskaya obl., g.Kobrin, ul. Sovetskaya 120</p> <p>Mon-Fri 09:00 &#8212; 18:00, Sat 9:00 &#8212; 14:00, day off &#8212; Sunday</p>"
+    },
+    {
+     "name": "IP Tunchik Aleksandr Vasil’evich",
+     "html": "<p>Online store address &#8212; <a href=\"http://gidroterm.by\"><strong>gidroterm.by</strong></a></p> <p>Brest Pionerskaya 40</p> <p>Mon-Fri 09:00-17:00, Sat 09:00-14:00, Sunday off</p>"
+    },
+    {
+     "name": "IP Ryabov Anatolij Anatol’evich",
+     "html": "<p>g. ZHabinka, ul. Pionerskaya 17a</p>"
+    },
+    {
+     "name": "OOO «TorgUniTri»",
+     "html": "<p>Online store address &#8212; <a href=\"http://torgynitri.by\"><strong>torgynitri.by</strong></a></p> <p>g. Brest, ul. Krasnogvardejskaya 129</p> <p>Mon-Fri 09:00-18:00, Sat 10:00-15:00</p>"
+    },
+    {
+     "name": "IP Mirchuk Dmitrij Aleksandrovich",
+     "html": "<p>g. malorita, Ul. Mayakovskogo d.24</p> <p>Mon-Fri 09:00-18:00<br /> lunch 13:30-14:30</p>"
+    }
+   ]
+  },
+  {
+   "region": "Grodno region",
+   "cards": [
+    {
+     "name": "IP Veremejko Sergej Georgievich",
+     "html": "<p>Dyatlovo, ul. Sovetskaya 3,</p> <p>Mon-Fri 09:00-18:00, Sat-Sun<br /> 09:00-14:00</p>"
+    },
+    {
+     "name": "OOO «SnabGruzStroj»",
+     "html": "<p>g. Grodno, ul. Magistral&#8217;naya, d. 8</p> <p>&nbsp;</p>"
+    },
+    {
+     "name": "IP Boyarinov Igor’ Mihajlovich",
+     "html": "<p>Grodnenskaya obl., g. Lida, ul. SHubina, d. 11</p> <p>Mon-Fri 10:00-18:00, Sat 10:00-15:00, day off-Sunday</p>"
+    },
+    {
+     "name": "OOO «Al’faMager»",
+     "html": "<p>g.Slonim, ul.Krasnoarmejskaya 51</p> <p>Mon-Fri 09:00-18:00, Sat 09:00-15:00, day off &#8212; Sunday</p>"
+    },
+    {
+     "name": "IP Basyuk Natal’ya Ivanovna",
+     "html": "<p>g. Novogrudok, ul. Sovetskaya, d. 30.</p> <p>Tue-Fri 10:00-18:00, Sat-Sun 10:00-15:00, day off-Monday</p>"
+    }
+   ]
+  },
+  {
+   "region": "Vitebsk region",
+   "cards": [
+    {
+     "name": "IP Haeckij Igor’ Vladimirovich",
+     "html": "<p>Vitebkaya obl., g. Dubrovno, ul. Lopan&#8217;kova d.14A</p> <p>09:00-18:00 daily</p>"
+    },
+    {
+     "name": "CHUP «StrojAvenyu»",
+     "html": "<p>Vitebsk ul. Kommunisticheskaya 23-3</p>"
+    }
+   ]
+  },
+  {
+   "region": "Mogilev region",
+   "cards": [
+    {
+     "name": "OOO «Santorgsnab»",
+     "html": "<p>g. Bobrujsk, ul. Pushkina, 126</p> <p>Mon-Sat 08:00-19:00, Wed 09:00-17:00</p>"
+    },
+    {
+     "name": "IP San’ko Natal’ya Evgen’evna",
+     "html": "<p>Mogilyovskaya oblast&#8217;, g.p. Krasnopol&#8217;e, ul. Antonova, d. 7</p> <p>Mon-Sat 10:00 &#8212; 17:30, Sunday &#8212; day off</p>"
+    }
+   ]
+  }
+ ],
+ "pois": [
+  {
+   "address": "7, улица Антонова, Краснополье, Краснопольский район, Могилёвская область, Беларусь",
+   "body": "<p>7, улица Антонова, Краснополье, Краснопольский район, Могилёвская область, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "53.336995849999994",
+    "lng": "31.399948316973575"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Санько Наталья Евгеньевна",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "53.3369521",
+     "lng": "31.3997886"
+    },
+    "ne": {
+     "lat": "53.3370972",
+     "lng": "31.4000126"
+    }
+   }
+  },
+  {
+   "address": "12/25, улица Пушкина, Ленинский район, Бобруйск, Могилёвская область, 213813, Беларусь",
+   "body": "<p>12б, улица Пушкина, Ленинский район, Бобруйск, Могилёвская область, 213813, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.12037635734111,
+    "lng": 29.226062893867493
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"Санторгснаб\"",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "Белбланкавыд, 23, Коммунистическая улица, Песковатик, Октябрьский район, Витебск, Витебская область, 210023, Беларусь",
+   "body": "<p>23-3, Коммунистическая улица, Песковатик, Октябрьский район, Витебск, Витебская область, 210023, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "55.2028549",
+    "lng": "30.211594"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ЧУП \"СтройАвеню\"",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "55.2028049",
+     "lng": "30.2115440"
+    },
+    "ne": {
+     "lat": "55.2029049",
+     "lng": "30.2116440"
+    }
+   }
+  },
+  {
+   "address": "14, улица Лопанькова, Дубровно, Дубровенский район, Витебская область, 211040, Беларусь",
+   "body": "<p>14а, улица Лопанькова, Дубровно, Дубровенский район, Витебская область, 211040, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 54.571228382496955,
+    "lng": 30.68463206291199
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Хаецкий Игорь Владимирович",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "Советская улица, Куборка, Новогрудок, Новогрудский район, Гродненская область, 231400, Беларусь",
+   "body": "<p>30, Советская улица, Куборка, Новогрудок, Новогрудский район, Гродненская область, 231400, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.5892351283878,
+    "lng": 25.81940531730652
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Басюк Наталья Ивановна",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "51, Красноармейская улица, Слоним, Слонимский район, Гродненская область, 231799, Беларусь",
+   "body": "<p>51, Красноармейская улица, Слоним, Слонимский район, Гродненская область, 231799, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "53.0854244",
+    "lng": "25.3226383"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"АльфаМагер\"",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "53.0853443",
+     "lng": "25.3225156"
+    },
+    "ne": {
+     "lat": "53.0855045",
+     "lng": "25.3227610"
+    }
+   }
+  },
+  {
+   "address": "Окнаград, 11, улица Шубина, Лида, Лидский район, Гродненская область, 231281, Беларусь",
+   "body": "<p>11, улица Шубина, Лида, Лидский район, Гродненская область, 231281, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.88530205203716,
+    "lng": 25.29535531997681
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Бояринов Игорь Михайлович",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "8, Магистральная улица, Восток, Октябрьский район, Гродно, Гродненская область, 230003, Беларусь",
+   "body": "<p>8, Магистральная улица, Восток, Октябрьский район, Гродно, Гродненская область, 230003, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "53.6779853",
+    "lng": "23.86332583653038"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"СнабГрузСтрой\"",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "53.6776340",
+     "lng": "23.8631195"
+    },
+    "ne": {
+     "lat": "53.6783439",
+     "lng": "23.8636265"
+    }
+   }
+  },
+  {
+   "address": "3, Советская улица, Дятлово, Дятловский район, Гродненская область, 231471, Беларусь",
+   "body": "<p>3, Советская улица, Дятлово, Дятловский район, Гродненская область, 231471, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "53.46635845",
+    "lng": "25.40528508202586"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Веремейко Сергей Георгиевич",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "53.4661749",
+     "lng": "25.4050271"
+    },
+    "ne": {
+     "lat": "53.4665111",
+     "lng": "25.4054457"
+    }
+   }
+  },
+  {
+   "address": "улица Маяковского, Малорита, Малоритский район, Брестская область, 225901, Беларусь",
+   "body": "<p>д 24, улица Маяковского, Малорита, Малоритский район, Брестская область, 225901, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 51.79636755170486,
+    "lng": 24.069001078605655
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Мирчук Дмитрий Александрович",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "Мебель Клуб, 129, Красногвардейская улица, Граевка, Ленинский район, Брест, Брестская область, 224000, Беларусь",
+   "body": "<p>129, Красногвардейская улица, Граевка, Ленинский район, Брест, Брестская область, 224000, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 52.12355232246114,
+    "lng": 23.698486089706424
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"ТоргУниТри\"",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "17, Пионерская улица, Жабинка, Жабинковский район, Брестская область, 225101, Беларусь",
+   "body": "<p>17а, Пионерская улица, Жабинка, Жабинковский район, Брестская область, 225101, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "52.2008991",
+    "lng": "24.019250910474028"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Рябов Анатолий Анатольевич",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "52.2008149",
+     "lng": "24.0191102"
+    },
+    "ne": {
+     "lat": "52.2009834",
+     "lng": "24.0193916"
+    }
+   }
+  },
+  {
+   "address": "Гидротерм, 40, Пионерская улица, Киевка, Московский район, Брест, Брестская область, 224220, Беларусь",
+   "body": "<p>40, Пионерская улица, Киевка, Московский район, Брест, Брестская область, 224220, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "52.1019681",
+    "lng": "23.7229014"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Тунчик Александр Васильевич",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "52.1019181",
+     "lng": "23.7228514"
+    },
+    "ne": {
+     "lat": "52.1020181",
+     "lng": "23.7229514"
+    }
+   }
+  },
+  {
+   "address": "120, Советская улица, Кобрин, Кобринский район, Брестская область, 225304, Беларусь",
+   "body": "<p>120, Советская улица, Кобрин, Кобринский район, Брестская область, 225304, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "52.2107976",
+    "lng": "24.336159873293532"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"ЛанданЛюкс\"",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "52.2105292",
+     "lng": "24.3359436"
+    },
+    "ne": {
+     "lat": "52.2110660",
+     "lng": "24.3363761"
+    }
+   }
+  },
+  {
+   "address": "3, улица Дворникова, Адамково, Ленинский район, Брест, Брестская область, 224014, Беларусь",
+   "body": "<p>3, улица Дворникова, Адамково, Ленинский район, Брест, Брестская область, 224014, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "52.106022249999995",
+    "lng": "23.66275784999999"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ЧТПУП \"Газтерма\"",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "52.1059128",
+     "lng": "23.6625797"
+    },
+    "ne": {
+     "lat": "52.1061317",
+     "lng": "23.6629360"
+    }
+   }
+  },
+  {
+   "address": "35, улица Козлова, Жлобин, Жлобинский район, Гомельская область, 247205, Беларусь",
+   "body": "<p>35, улица Козлова, Жлобин, Жлобинский район, Гомельская область, 247205, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "52.8965719",
+    "lng": "30.019516417765033"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Ружицкий Олег Анатольевич",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "52.8963222",
+     "lng": "30.0193268"
+    },
+    "ne": {
+     "lat": "52.8968215",
+     "lng": "30.0197061"
+    }
+   }
+  },
+  {
+   "address": "Зерносушилка, 127А, Первомайская улица, Жлобин, Жлобинский район, Гомельская область, 247191, Беларусь",
+   "body": "<p>127А, Первомайская улица, Жлобин, Жлобинский район, Гомельская область, 247191, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "52.8927086",
+    "lng": "30.01858366005535"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Кухаренко Евгений Владимирович",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "52.8925966",
+     "lng": "30.0183490"
+    },
+    "ne": {
+     "lat": "52.8928381",
+     "lng": "30.0188997"
+    }
+   }
+  },
+  {
+   "address": "14, проспект Ленина, Центральный район, Гомель, Гомельская область, 240000, Беларусь",
+   "body": "<p>14, проспект Ленина, Центральный район, Гомель, Гомельская область, 240000, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "52.4260615",
+    "lng": "31.005192245676668"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"Мир Сантехника\"",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "52.4258881",
+     "lng": "31.0047357"
+    },
+    "ne": {
+     "lat": "52.4262606",
+     "lng": "31.0059089"
+    }
+   }
+  },
+  {
+   "address": "улица Карла Маркса, 2-й микрорайон, Жлобин, Жлобинский район, Гомельская область, 247195, Беларусь",
+   "body": "<p>дом 64, улица Карла Маркса, 2-й микрорайон, Жлобин, Жлобинский район, Гомельская область, 247195, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 52.89967756002656,
+    "lng": 30.05916774272919
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"СтилонТрэйд\"",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "ЖКХ РСУ, 5, Техническая улица, Орда, Клецк, Клецкий район, Минская область, 222531, Беларусь",
+   "body": "<p>ЖКХ РСУ, 5, Техническая улица, Орда, Клецк, Клецкий район, Минская область, 222531, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "53.0575721",
+    "lng": "26.6341011"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ЧТУП «Промтрейд»",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "53.0575221",
+     "lng": "26.6340511"
+    },
+    "ne": {
+     "lat": "53.0576221",
+     "lng": "26.6341511"
+    }
+   }
+  },
+  {
+   "address": "2, улица Чапаева, Марьина Горка, Пуховичский район, Минская область, 222810, Беларусь",
+   "body": "<p>2, улица Чапаева, Марьина Горка, Пуховичский район, Минская область, 222810, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.516261007561425,
+    "lng": 28.132520914077762
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Гребень Елена Павловна",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "32, улица Горовца, Серебрянка-6, Серебрянка, Ленинский район, Минск, 220094, Беларусь",
+   "body": "<p>пом.130, 32, улица Горовца, Серебрянка-6, Серебрянка, Ленинский район, Минск, 220094, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": "53.8683951",
+    "lng": "27.61000937518"
+   },
+   "poly": null,
+   "props": [],
+   "title": "ИП Барон Татьяна Николаевна",
+   "type": null,
+   "url": null,
+   "viewport": {
+    "sw": {
+     "lat": "53.8681398",
+     "lng": "27.6097040"
+    },
+    "ne": {
+     "lat": "53.8686625",
+     "lng": "27.6106517"
+    }
+   }
+  },
+  {
+   "address": "Аптека №4, 12Б, улица Алибегова, Михалово, Московский район, Минск, 220116, Беларусь",
+   "body": "<p>12Б, улица Алибегова, Михалово, Московский район, Минск, 220116, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.87223858143227,
+    "lng": 27.480690479278564
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"СанБизнесГрупп\"",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "Wildberies, 64, улица Матусевича, Домбровка, Фрунзенский район, Минск, 220104, Беларусь",
+   "body": "<p>офис.151, 64, улица Матусевича, Домбровка, Фрунзенский район, Минск, 220104, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.91761275563868,
+    "lng": 27.457864880561832
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО «ГазТеплоТорг»",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "Интергласс, 52, проспект Пушкина, Раковское шоссе, Фрунзенский район, Минск, 220073, Беларусь",
+   "body": "<p>Интергласс, 52, проспект Пушкина, Раковское шоссе, Фрунзенский район, Минск, 220073, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.91668386394042,
+    "lng": 27.4963653087616
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"Бифитер\"",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "13/3, улица Змитрока Бядули, Архиерейская Слободка, Партизанский район, Минск, 220034, Беларусь",
+   "body": "<p>13/4, улица Змитрока Бядули, Архиерейская Слободка, Партизанский район, Минск, 220034, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.90305504078456,
+    "lng": 27.586653828620914
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"Склад Котлов\"",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "4/5, улица Бирюзова, Кальвария, Тучинка, Фрунзенский район, Минск, 220079, Беларусь",
+   "body": "<p>4/5, улица Бирюзова, Кальвария, Тучинка, Фрунзенский район, Минск, 220079, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.91607415950568,
+    "lng": 27.513531446456913
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО «Город котлов и отопления»",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "9, улица Монтажников, Фрунзенский район, Минск, 220059, Беларусь",
+   "body": "<p>9, улица Монтажников, Фрунзенский район, Минск, 220059, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.87107153954598,
+    "lng": 27.41200983524323
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"БЛК7\"",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "7, улица Олега Кошевого, Тракторозаводской посёлок, Партизанский район, Минск, 220070, Беларусь",
+   "body": "<p>7, улица Олега Кошевого, Тракторозаводской посёлок, Партизанский район, Минск, 220070, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.88626330111692,
+    "lng": 27.608578205108646
+   },
+   "poly": null,
+   "props": [],
+   "title": "ООО \"ДЭШ\"",
+   "type": null,
+   "url": null,
+   "viewport": null
+  },
+  {
+   "address": "Центральная улица, Мачулищи, Минский район, Минская область, 223012, Беларусь",
+   "body": "<p>Центральная улица 1А-2, Мачулищи, Минский район, Минская область, 223012, Беларусь</p>\n",
+   "data": null,
+   "email": null,
+   "iconid": null,
+   "images": [],
+   "kml": null,
+   "name": null,
+   "oid": null,
+   "otype": null,
+   "point": {
+    "lat": 53.78279093768905,
+    "lng": 27.590623497962955
+   },
+   "poly": null,
+   "props": [],
+   "title": "Центральная улица",
+   "type": null,
+   "url": null,
+   "viewport": null
+  }
+ ]
+}
