@@ -10,6 +10,20 @@ class Helpers
     public const METHOD_GET = 'GET';
     public const METHOD_POST = 'POST';
 
+    /**
+     * Новогодний сезон: с 1 декабря по 14 января включительно (до Старого
+     * Нового года). В это время шапка показывает новогодний декор — колпак
+     * на логотипе и колокольчик на кнопке «Где купить?». Дата берётся по
+     * часовому поясу сайта. Кеш страниц живёт несколько часов, поэтому после
+     * 14 января декор пропадает с первым обновлением кеша или выкладкой.
+     */
+    public static function isNewYearSeason(): bool
+    {
+        $md = (int) wp_date('nd');
+
+        return $md >= 1201 || $md <= 114;
+    }
+
     public static function getRequest(
         string $method,
         array  $params,

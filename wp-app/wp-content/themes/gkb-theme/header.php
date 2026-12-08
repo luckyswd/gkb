@@ -128,9 +128,31 @@ $searchItems = [];
 $searchPopular = [];
 $searchIcon = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 $logoutLabel = $fields['logout'] ?? ($lang === 'en' ? 'Log out' : 'Выйти');
+
+/* Новогодний декор (1 декабря — 14 января): колпак на логотипе и колокольчик
+   на кнопке «Где купить?». Рисунки — встроенный SVG, без лишних запросов. */
+$isNewYear = Helpers::isNewYearSeason();
+$newYearHat = '<svg class="gkb-ny-hat" viewBox="0 0 64 56" aria-hidden="true" focusable="false">'
+    . '<path d="M9 41C12 22 26 7 44 7c9 0 14 7 13 18-4-5-9-7-14-5 5 6 9 13 11 21Z" fill="#d7263d"/>'
+    . '<path d="M44 7c9 0 14 7 13 18-4-5-9-7-14-5C40 14 40 9 44 7Z" fill="#a8172b"/>'
+    . '<path d="M14 36c6-14 16-23 26-26" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-linecap="round"/>'
+    . '<rect x="4" y="36" width="56" height="14" rx="7" fill="#fff"/>'
+    . '<rect x="4" y="36" width="56" height="14" rx="7" fill="none" stroke="#d9dde3"/>'
+    . '<circle cx="56" cy="28" r="6.5" fill="#fff" stroke="#d9dde3"/>'
+    . '</svg>';
+$newYearBell = '<svg class="gkb-ny-bell" viewBox="0 0 48 48" aria-hidden="true" focusable="false">'
+    . '<path d="M8 13c4-4 9-5 12-2-4 1-6 3-7 6-2-1-4-2-5-4Z" fill="#1f8a3a"/>'
+    . '<path d="M40 13c-4-4-9-5-12-2 4 1 6 3 7 6 2-1 4-2 5-4Z" fill="#1f8a3a"/>'
+    . '<path d="M24 12c-8 0-12 6-12 14 0 5-2 8-5 11h34c-3-3-5-6-5-11 0-8-4-14-12-14Z" fill="#f4b400"/>'
+    . '<path d="M24 12c-8 0-12 6-12 14 0 5-2 8-5 11h7c2-3 3-6 3-11 0-6 2-11 7-14Z" fill="#ffd54a"/>'
+    . '<rect x="6" y="35" width="36" height="4" rx="2" fill="#d99a00"/>'
+    . '<circle cx="24" cy="42" r="3.5" fill="#d99a00"/>'
+    . '<circle cx="21" cy="10" r="3" fill="#d7263d"/><circle cx="27" cy="10" r="3" fill="#d7263d"/>'
+    . '<circle cx="24" cy="8" r="3" fill="#e8384f"/>'
+    . '</svg>';
 ?>
 
-<body>
+<body<?= $isNewYear ? ' class="is-new-year"' : '' ?>>
 <header id="header" class="gkb-header">
     <div class="container">
 
@@ -138,6 +160,7 @@ $logoutLabel = $fields['logout'] ?? ($lang === 'en' ? 'Log out' : 'Выйти');
             <?php if (!empty($logo)) : ?>
                 <a href="<?= esc_url(home_url('/')) ?>" class="gkb-header__logo">
                     <img src="<?= esc_url($logo['url']) ?>" alt="<?= esc_attr($logo['title'] ?? '') ?>" width="180" height="44">
+                    <?= $isNewYear ? $newYearHat : '' ?>
                 </a>
             <?php endif; ?>
 
@@ -254,12 +277,13 @@ $logoutLabel = $fields['logout'] ?? ($lang === 'en' ? 'Log out' : 'Выйти');
 
             <a href="<?= esc_url($whereUrl) ?>" class="gkb-btn gkb-btn--primary gkb-btn--sm gkb-header__cta">
                 <?= esc_html($whereTitle) ?>
+                <?= $isNewYear ? $newYearBell : '' ?>
             </a>
         </div>
 
         <div class="gkb-header__quick">
             <a href="<?= esc_url($catalogUrl) ?>" class="gkb-btn gkb-btn--secondary gkb-btn--block"><?= esc_html($allProductsLabel) ?></a>
-            <a href="<?= esc_url($whereUrl) ?>" class="gkb-btn gkb-btn--primary gkb-btn--block"><?= esc_html($whereTitle) ?></a>
+            <a href="<?= esc_url($whereUrl) ?>" class="gkb-btn gkb-btn--primary gkb-btn--block gkb-header__cta"><?= esc_html($whereTitle) ?><?= $isNewYear ? $newYearBell : '' ?></a>
         </div>
 
         <div class="gkb-header__mobile" id="gkb-mobile-menu" hidden>

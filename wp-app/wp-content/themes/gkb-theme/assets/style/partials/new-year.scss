@@ -1,0 +1,74 @@
+/* Новогодний декор шапки (1 декабря — 14 января, см. Helpers::isNewYearSeason).
+   Разметка появляется только в сезон, поэтому стили ниже в остальное время
+   ни на что не действуют. */
+
+.is-new-year {
+    .gkb-header__logo {
+        position: relative;
+    }
+
+    /* колпак Деда Мороза набекрень на букве «B» логотипа (над «GK» — росток) */
+    .gkb-ny-hat {
+        position: absolute;
+        top: 4px;
+        right: 1px;
+        width: 24px;
+        height: 21px;
+        transform: rotate(15deg);
+        transform-origin: 30% 90%;
+        pointer-events: none;
+        filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .12));
+    }
+
+    /* колокольчик на кнопке «Где купить?» */
+    .gkb-header__cta {
+        position: relative;
+        overflow: visible;
+    }
+
+    .gkb-ny-bell {
+        position: absolute;
+        top: -17px;
+        right: -13px;
+        width: 30px;
+        height: 30px;
+        transform: rotate(14deg);
+        transform-origin: 50% 15%;
+        pointer-events: none;
+        filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .15));
+        animation: gkb-ny-bell-swing 4s ease-in-out infinite;
+    }
+
+    .gkb-header__cta:hover .gkb-ny-bell {
+        animation-duration: 1s;
+    }
+}
+
+/* покачивается раз в несколько секунд, а не постоянно */
+@keyframes gkb-ny-bell-swing {
+    0%, 70%, 100% { transform: rotate(14deg); }
+    76% { transform: rotate(-8deg); }
+    82% { transform: rotate(26deg); }
+    88% { transform: rotate(4deg); }
+    94% { transform: rotate(18deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .is-new-year .gkb-ny-bell {
+        animation: none;
+    }
+}
+
+@include _900 {
+    .is-new-year .gkb-ny-hat {
+        top: 3px;
+        right: 1px;
+        width: 21px;
+        height: 18px;
+    }
+
+    /* кнопка у края экрана — колокольчик не выносим за поле страницы */
+    .is-new-year .gkb-ny-bell {
+        right: -8px;
+    }
+}
